@@ -179,6 +179,9 @@ A successful response indicates that the email has been accepted for delivery by
 }
 ```
 
+**Author**
+Alexander Ukwueze
+
 **Errors**:
 
 - **400 Bad Request**: `{"message": "Missing required fields"}` - Returned if one or more required fields are missing from the request body.
