@@ -118,6 +118,9 @@ A successful mutation returns the unique `_id` of the newly created order docume
 "j7y2x9q8z4f6v..."
 ```
 
+**Author**
+Alexander Ukwueze
+
 **Errors**:
 
 - **Convex Validation Error**: The mutation will fail if the provided payload does not match the schema defined in `convex/schema.ts`.
