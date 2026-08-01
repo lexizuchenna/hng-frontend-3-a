@@ -46,7 +46,7 @@ export default function generateEmail({
         <td>${item.name}</td>
         <td>${item.quantity}</td>
         <td>$${item.price.toFixed(2)}</td>
-      </tr>`
+      </tr>`,
     )
     .join("");
 
@@ -210,3 +210,5 @@ export default function generateEmail({
   </html>
   `;
 }
+
+export const NON = "";
